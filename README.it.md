@@ -6,7 +6,7 @@
 
 **Monitoraggio web per le PMI svizzere.** Website-Wächter («guardiano del sito») controlla regolarmente il tuo sito e ti avvisa quando non è raggiungibile, quando il certificato TLS sta per scadere o quando il modulo di contatto non accetta più richieste.
 
-[Apri il sito](https://barrierefreiheits-check.ch/) · [Vedi i piani](https://barrierefreiheits-check.ch/#tarife) · [Wiki (inglese)](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home-English)
+[Apri il sito](https://barrierefreiheits-check.ch/) · [Vedi i piani](https://barrierefreiheits-check.ch/#tarife) · [Wiki](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home-Italiano)
 
 Il sito e lo shop sono in tedesco.
 

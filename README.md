@@ -8,6 +8,15 @@
 
 [Website öffnen](https://barrierefreiheits-check.ch/) · [Tarife ansehen](https://barrierefreiheits-check.ch/#tarife) · [Wiki](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home)
 
+## Sprachen · Languages · Lingue · Langues
+
+| | | README | Wiki |
+|---|---|---|---|
+| **Deutsch** | Website-Monitoring für Schweizer KMU | [README lesen](README.md) | [Wiki öffnen](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home) |
+| **English** | Website monitoring for Swiss SMEs | [Read the README](README.en.md) | [Open the wiki](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home-English) |
+| **Italiano** | Monitoraggio web per le PMI svizzere | [Leggi il README](README.it.md) | [Apri il wiki](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home-Italiano) |
+| **Français** | Surveillance web pour les PME suisses | [Lire le README](README.fr.md) | [Ouvrir le wiki](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home-Francais) |
+
 ## Was geprüft wird
 
 ![Drei Prüfungen: Erreichbarkeit und TLS, Kontaktformular, defekte Links](Marketing/pruefungen-de.png)
@@ -52,6 +61,13 @@ Stand: Dezember 2026. Verbindlich sind die Angaben im [Shop](https://barrierefre
 4. Danach wird die erste Messung eingeplant.
 
 Die Formularprüfung startet erst, wenn Testformular und Testdaten mit dir abgestimmt sind. Mehr dazu steht im Wiki unter [Erste Schritte](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Erste-Schritte).
+
+## Mehr im Wiki
+
+- [Startseite](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Home): Überblick über alle Themen
+- [Erste Schritte](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Erste-Schritte): Website anmelden und Domain bestätigen
+- [Prüfungen und Alarme](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Pruefungen-und-Alarme): was geprüft wird und was du bei einem Alarm tun kannst
+- [Tarife und FAQ](https://github.com/Lugi-Geek/barrierefreiheits-check/wiki/Tarife-und-FAQ): Tarife vergleichen und häufige Fragen
 
 ## Daten
 
